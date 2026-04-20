@@ -1,0 +1,8 @@
+numpy==1.23.5
+tensorflow==2.13.0
+librosa==0.10.0
+openl3==0.4.2
+scikit-learn
+pandas
+tqdm
+setuptools==59.5.0
